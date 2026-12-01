@@ -33,6 +33,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,500;0,600;0,700;0,800;0,900;1,600&family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@500;600&display=swap" rel="stylesheet">
+<link rel="preload" href="assets/consultations/hero-desktop.webp" as="image" type="image/webp" media="(min-width:641px)">
 <link rel="stylesheet" href="css/styles.css">
 <script src="js/meta-pixel.js?v=20261104"></script>
 <script type="application/ld+json">
@@ -122,99 +123,63 @@
 <main>
 
   <!-- HERO -->
-  <section class="hero">
+  <section class="hero hero-v2">
     <div class="wrap hero-grid">
-      <div>
-        <span class="eyebrow">India-based export enablement</span>
-        <h1>Your dedicated international sales team, <span class="accent">without hiring one.</span></h1>
-        <p class="lead">Meetxport runs exclusive buyer outreach, helps protect your shipments, supports insurance claims and arranges the right event meetings — so you can focus on closing business.</p>
+      <div class="hero-copy">
+        <span class="eyebrow">For Indian exporters · Teams in India &amp; Dubai</span>
+        <h1>Meet verified international buyers <span class="accent">— without hiring a sales team.</span></h1>
+        <p class="lead">We find, contact and follow up with buyers for you, from your own Gmail and LinkedIn.</p>
         <div class="hero-ctas">
-          <a href="services.html#outreach" class="btn btn-gold">Exclusive Outreach <span class="btn-arrow">→</span></a>
-          <a href="services.html#event-meetings" class="btn btn-outline">Plan an event visit <span class="btn-arrow">→</span></a>
+          <a href="contact.html" class="btn btn-gold">Book a free export consultation <span class="btn-arrow">→</span></a>
+          <a href="#how" class="btn btn-outline">See how it works <span class="btn-arrow">↓</span></a>
         </div>
-        <div class="hero-trust">
-          <span>Exclusive to your business</span>
-          <span>Sent from your own Gmail &amp; LinkedIn</span>
-          <span>Weekly reporting</span>
-        </div>
+        <ul class="hero-proof" aria-label="Meetxport in numbers">
+          <li><strong>2,456+</strong> exporters consulted</li>
+          <li><strong>21.5%</strong> buyer conversion</li>
+          <li><a href="https://www.instagram.com/meetxport/" target="_blank" rel="noopener"><strong>5.8K</strong> community on Instagram</a></li>
+        </ul>
       </div>
 
-      <div class="outreach-dashboard reveal" id="routePanel">
-        <div class="dashboard-main">
-          <div class="route-label"><span class="live-dot"></span>Live outreach network · updated daily</div>
-
-          <div class="network-stage">
-            <svg id="networkMap" viewBox="0 0 420 420" fill="none">
-              <g id="countryMap" aria-label="World country map"></g>
-              <circle id="originRingOne" cx="120" cy="220" r="7" class="origin-ring origin-ring-1"/>
-              <circle id="originRingTwo" cx="120" cy="220" r="7" class="origin-ring origin-ring-2"/>
-              <circle id="originNode" cx="120" cy="220" r="7" fill="#E7A94C" class="pulse"/>
-              <text id="originLabel" x="90" y="248" fill="var(--ink-2)" font-family="IBM Plex Mono, monospace" font-size="10">INDIA</text>
-
-              <circle id="nodeGermany" cx="300" cy="90" r="4.5" fill="#7B2FE0"/>
-              <circle id="nodeSingapore" cx="340" cy="195" r="4.5" fill="#7B2FE0"/>
-              <circle id="nodeSouthAfrica" cx="300" cy="290" r="4.5" fill="#7B2FE0"/>
-              <circle id="nodeUae" cx="190" cy="80" r="4.5" fill="#7B2FE0"/>
-              <circle id="nodeUsa" cx="70" cy="90" r="4.5" fill="#7B2FE0"/>
-
-              <path id="routeGermany" class="dash" d="M120 220 C 180 150, 230 110, 300 90" stroke="#7B2FE0" stroke-width="1.4" opacity=".45"/>
-              <path id="routeSingapore" class="dash" d="M120 220 C 220 210, 280 200, 340 195" stroke="#7B2FE0" stroke-width="1.4" opacity=".45"/>
-              <path id="routeSouthAfrica" class="dash" d="M120 220 C 190 250, 240 275, 300 290" stroke="#7B2FE0" stroke-width="1.4" opacity=".45"/>
-              <path id="routeUae" class="dash" d="M120 220 C 150 170, 165 120, 190 80" stroke="#7B2FE0" stroke-width="1.4" opacity=".45"/>
-              <path id="routeUsa" class="dash" d="M120 220 C 100 170, 85 130, 70 90" stroke="#7B2FE0" stroke-width="1.4" opacity=".45"/>
-
-              <text id="labelGermany" x="305" y="86" fill="var(--muted)" font-family="IBM Plex Mono, monospace" font-size="8">GERMANY</text>
-              <text id="labelSingapore" x="345" y="193" fill="var(--muted)" font-family="IBM Plex Mono, monospace" font-size="8">SINGAPORE</text>
-              <text id="labelSouthAfrica" x="305" y="306" fill="var(--muted)" font-family="IBM Plex Mono, monospace" font-size="8">SOUTH AFRICA</text>
-              <text id="labelUae" x="160" y="70" fill="var(--muted)" font-family="IBM Plex Mono, monospace" font-size="8">UAE</text>
-              <text id="labelUsa" x="30" y="80" fill="var(--muted)" font-family="IBM Plex Mono, monospace" font-size="8">USA</text>
-            </svg>
-
-            <div class="live-cards" id="liveCards"></div>
-          </div>
+      <figure class="hero-photo reveal">
+        <picture>
+          <source media="(max-width:640px)" srcset="assets/consultations/hero-mobile.webp" type="image/webp">
+          <source srcset="assets/consultations/hero-desktop.webp" type="image/webp">
+          <img src="assets/consultations/consultation-agro.jpg" width="1000" height="529" fetchpriority="high" alt="A Meetxport consultant on a video call with two exporters from an agri business, planning their buyer outreach">
+        </picture>
+        <figcaption class="hero-photo-caption"><span class="consult-dot"></span>A real Meetxport consultation · client names hidden</figcaption>
+        <div class="hero-float hero-float-1" aria-hidden="true">
+          <span class="hero-float-icon">✓</span>
+          <span><strong>Meeting confirmed</strong><em>Procurement team, UAE</em></span>
         </div>
-
-        <div class="dashboard-side">
-          <div class="today-card">
-            <h4>Today's Outreach <span class="today-updated" id="outreachUpdated"></span></h4>
-            <div class="today-row">
-              <span class="today-icon today-icon-mail"></span>
-              <span class="today-label">Emails sent</span>
-              <span class="today-val" data-target="184">0</span>
-              <span class="today-trend">↑12%</span>
-            </div>
-            <div class="today-row">
-              <span class="today-icon today-icon-linkedin"></span>
-              <span class="today-label">LinkedIn messages</span>
-              <span class="today-val" data-target="62">0</span>
-              <span class="today-trend">↑8%</span>
-            </div>
-            <div class="today-row">
-              <span class="today-icon today-icon-reply"></span>
-              <span class="today-label">Replies received</span>
-              <span class="today-val" data-target="9">0</span>
-              <span class="today-trend">↑18%</span>
-            </div>
-            <div class="today-row">
-              <span class="today-icon today-icon-meeting"></span>
-              <span class="today-label">Meetings scheduled</span>
-              <span class="today-val" data-target="2">0</span>
-              <span class="today-trend">↑100%</span>
-            </div>
-          </div>
-
-          <div class="next-meeting-card">
-            <div class="meeting-date"><span class="meeting-month" id="meetingMonth">--</span><span class="meeting-day" id="meetingDay">--</span></div>
-            <div class="meeting-info">
-              <span class="meeting-time" id="meetingTime">Updating today's schedule</span>
-              <span class="meeting-title" id="meetingTitle">Loading next meeting</span>
-              <span class="meeting-sub" id="meetingSub">Please wait</span>
-            </div>
-          </div>
+        <div class="hero-float hero-float-2" aria-hidden="true">
+          <span class="hero-float-icon hero-float-icon-gold">↗</span>
+          <span><strong>Weekly report sent</strong><em>Buyers contacted, replies, next steps</em></span>
         </div>
-      </div>
+        <span class="hero-float-note">Cards show an example of what clients receive</span>
+      </figure>
     </div>
   </section>
+
+  <!-- SECTORS & TRADE FAIRS STRIP -->
+  <div class="sector-strip">
+    <div class="wrap sector-strip-inner">
+      <div class="sector-group">
+        <span class="sector-label">Sectors we serve</span>
+        <span class="sector-pill">⚙️ Engineering</span>
+        <span class="sector-pill">🧵 Textiles</span>
+        <span class="sector-pill">🌾 Agri &amp; Food</span>
+        <span class="sector-pill">💊 Pharma</span>
+        <span class="sector-pill">📦 Packaging</span>
+        <span class="sector-pill">🧪 Chemicals</span>
+      </div>
+      <div class="sector-group">
+        <span class="sector-label">Trade fairs we cover</span>
+        <span class="sector-pill sector-pill-fair">Gulfood</span>
+        <span class="sector-pill sector-pill-fair">Canton Fair</span>
+        <span class="sector-pill sector-pill-fair">Hannover Messe</span>
+      </div>
+    </div>
+  </div>
 
   <!-- PROOF POINTS -->
   <section class="proof-section">
@@ -673,8 +638,6 @@
   </div>
 </footer>
 
-<script src="https://cdn.jsdelivr.net/npm/d3@7/dist/d3.min.js"></script>
-<script src="https://cdn.jsdelivr.net/npm/topojson-client@3/dist/topojson-client.min.js"></script>
 <script src="js/script.js?v=20261104-px"></script>
 </body>
 </html>
