@@ -4,7 +4,7 @@
 //   * object "instagram" — Instagram DMs (messaging) and comments (field "comments")
 //   * object "whatsapp_business_account" — WhatsApp delivery receipts and incoming replies
 //
-// Callback URL: https://meetxport.com/api/meta-webhook
+// Callback URL: https://www.meetxport.com/api/meta-webhook
 // Verify token: META_VERIFY_TOKEN. Every POST is checked against META_APP_SECRET.
 
 const crypto = require('crypto')

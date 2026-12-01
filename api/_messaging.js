@@ -204,7 +204,7 @@ async function notifyTeam(lead, settings, serviceNames = {}) {
   ].filter(([, v]) => v).map(([k, v]) => `${k}: ${v}`)
   return sendEmail({
     to, subject: `New lead ${lead.lead_code} — ${lead.name || lead.phone || 'from ' + label} (${label})`,
-    text: `${lines.join('\n')}\n\nOpen the CRM: https://meetxport.com/crm.html`,
+    text: `${lines.join('\n')}\n\nOpen the CRM: https://www.meetxport.com/crm.html`,
   })
 }
 

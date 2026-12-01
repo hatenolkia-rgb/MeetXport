@@ -84,7 +84,7 @@ Roles: **Super admin** (everything, including Team, Settings and deleting record
 1. Create a project at supabase.com, then **SQL Editor** → paste `supabase/crm-schema.sql` → **Run**.
 2. **Authentication → Users → Add user** with your email and password (tick "Auto confirm"). Then make yourself super admin in the SQL Editor:
    `insert into crm_users(id, email, full_name, role) select id, email, 'Your Name', 'super_admin' from auth.users where email = 'you@example.com';`
-3. **Authentication → Sign In / Providers**: turn off "Allow new users to sign up". **URL Configuration**: Site URL `https://meetxport.com`, and add `https://meetxport.com/crm.html` to Redirect URLs.
+3. **Authentication → Sign In / Providers**: turn off "Allow new users to sign up". **URL Configuration**: Site URL `https://www.meetxport.com`, and add `https://www.meetxport.com/crm.html` to Redirect URLs.
 4. Put the Project URL and `anon` key into `js/supabase-config.js`. Later team members are added from the CRM's **Team** page.
 
 **2. Vercel environment variables** (Project → Settings → Environment Variables)
@@ -107,7 +107,7 @@ Roles: **Super admin** (everything, including Team, Settings and deleting record
 
 **3. Meta app** (developers.facebook.com, a Business app owned by the Meetxport business)
 - Permissions for the system-user token: `leads_retrieval`, `pages_show_list`, `pages_read_engagement`, `pages_manage_metadata`, `pages_messaging`, `pages_manage_engagement`, `instagram_basic`, `instagram_manage_messages`, `instagram_manage_comments`, `business_management`.
-- **Webhooks**: callback URL `https://meetxport.com/api/meta-webhook` with your `META_VERIFY_TOKEN`. Subscribe:
+- **Webhooks**: callback URL `https://www.meetxport.com/api/meta-webhook` with your `META_VERIFY_TOKEN`. Subscribe:
   - **Page**: `leadgen`, `feed`, `messages`, `message_echoes`
   - **Instagram**: `messages`, `message_echoes`, `comments`
   - **WhatsApp Business Account**: `messages`
