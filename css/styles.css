@@ -722,51 +722,7 @@ footer{ padding:64px 0 30px; }
 }
 @media (max-width:560px){ .social-feed{ padding:10px 0 64px; } .feed-tile{ flex-basis:270px; height:560px; } }
 
-/* ── Hero v2: real consultation photo, one clear CTA, readable proof ── */
-.brand img{ height:62px; }
-@media (max-width:640px){ .brand img{ height:50px; } }
-.hero-v2{ padding:64px 0 56px; }
-.hero-v2 .hero-grid{ grid-template-columns:1fr 1.05fr; gap:56px; }
-.hero-v2 h1{ font-size:clamp(34px,4.6vw,56px); }
-.hero-v2 p.lead{ font-size:19px; color:var(--ink-2); max-width:470px; margin-bottom:30px; }
-.hero-v2 .hero-ctas{ margin-bottom:28px; }
-.hero-proof{ list-style:none; display:flex; flex-wrap:wrap; gap:10px 24px; margin:0; padding:0; }
-.hero-proof li{ display:flex; align-items:baseline; gap:2px; font-size:15px; color:var(--muted); }
-.hero-proof li::before{ content:""; width:6px; height:6px; border-radius:50%; background:var(--gold); margin-right:8px; align-self:center; flex:none; }
-.hero-proof strong{ color:var(--ink); font-family:'Space Grotesk', sans-serif; font-size:17px; margin-right:4px; }
-.hero-proof a{ color:inherit; }
-.hero-proof a:hover strong{ color:var(--purple); }
-.hero-photo{ position:relative; margin:0; padding:0 0 34px; }
-.hero-photo img{ display:block; width:100%; height:auto; border-radius:22px; border:1px solid var(--line); box-shadow:0 34px 70px -34px rgba(24,11,51,.45); background:#131317; }
-.hero-photo-caption{ display:flex; align-items:center; gap:8px; margin-top:12px; font-size:13px; color:var(--muted); }
-.hero-float{ position:absolute; display:flex; align-items:center; gap:10px; padding:11px 14px; border-radius:14px; background:var(--white); border:1px solid var(--line); box-shadow:0 18px 40px -18px rgba(24,11,51,.4); font-size:13px; line-height:1.25; }
-.hero-float strong{ display:block; color:var(--ink); font-size:13.5px; }
-.hero-float em{ display:block; font-style:normal; color:var(--muted); font-size:12px; }
-.hero-float-icon{ width:30px; height:30px; flex:none; border-radius:50%; display:inline-flex; align-items:center; justify-content:center; background:#E8F7EE; color:#1A8F4C; font-weight:700; }
-.hero-float-icon-gold{ background:#FFF3DF; color:#B7791F; }
-.hero-float-1{ right:-20px; bottom:70px; }
-.hero-float-2{ left:-24px; top:-18px; }
-.hero-float-note{ position:absolute; right:0; bottom:0; font-size:11px; color:var(--muted); font-style:italic; }
-@media (max-width:900px){
-  .hero-v2 .hero-grid{ grid-template-columns:1fr; gap:36px; }
-  .hero-float-1{ right:auto; left:10px; bottom:96px; }
-  .hero-float-2{ left:10px; top:10px; }
-}
-@media (max-width:640px){
-  .hero-v2{ padding:36px 0 30px; }
-  .hero-v2 p.lead{ font-size:17px; }
-  .hero-v2 .hero-ctas .btn{ width:100%; justify-content:center; }
-  .hero-proof{ gap:8px 18px; }
-  .hero-proof li{ font-size:14px; }
-  .hero-v2 .eyebrow{ white-space:normal; text-align:left; line-height:1.4; }
-  .hero-proof strong{ font-size:16px; }
-  .hero-float{ padding:8px 11px; }
-  .hero-float em{ display:none; }
-  .hero-photo-caption{ font-size:12px; }
-  .hero-float-note{ position:static; display:block; margin-top:4px; }
-  .hero-photo{ padding-bottom:0; }
-}
-
+/* ── Sectors & trade fairs strip (under the hero) ──────────────── */
 .sector-strip{ border-top:1px solid var(--line); border-bottom:1px solid var(--line); background:var(--white); padding:18px 0; }
 .sector-strip-inner{ display:flex; flex-wrap:wrap; justify-content:space-between; gap:14px 30px; }
 .sector-group{ display:flex; flex-wrap:wrap; align-items:center; gap:8px; }
